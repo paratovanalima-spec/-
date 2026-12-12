@@ -1,0 +1,6 @@
+{
+  "name": "Тепло — Трекер приёма и титрации",
+  "description": "Бережный личный трекер приёма лекарств с умным календарём увеличения дозировок, фиксацией доз, журналом и напоминаниями.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
